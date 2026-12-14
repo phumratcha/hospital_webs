@@ -37,8 +37,7 @@ pub fn ClinicsPage() -> impl IntoView {
             clinics
                 .iter()
                 .filter(|c| {
-                    c.name.to_lowercase().contains(&q)
-                        || c.location.to_lowercase().contains(&q)
+                    c.name.to_lowercase().contains(&q) || c.location.to_lowercase().contains(&q)
                 })
                 .cloned()
                 .collect::<Vec<_>>()

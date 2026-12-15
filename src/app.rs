@@ -7,7 +7,17 @@ use leptos_router::{
 
 use crate::components::{footer::Footer, navbar::Navbar};
 use crate::pages::{
-    about_hospital::history::HistoryPage, clinics::ClinicsPage, home::HomePage, news::NewsPage,
+    about_hospital::{
+        e_book::EBookPage, foundation::FoundationPage, history::HistoryPage,
+        management_structure::ManagementStructurePage, map::MapPage,
+        operational_plan::OperationalPlanPage,
+        organizational_structure::OrganizationalStructurePage, statistic_book::StatisticBookPage,
+        strategic_development_plan::StrategicDevelopmentPlanPage, visions::VisionPage,
+    },
+    clinics::ClinicsPage,
+    doctor_schedule::doctor_name::DoctorNamePage,
+    home::HomePage,
+    news::NewsPage,
 };
 
 pub fn shell(options: LeptosOptions) -> impl IntoView {
@@ -58,8 +68,17 @@ pub fn App() -> impl IntoView {
                         <Route path=StaticSegment("") view=HomePage />
                         <Route path=StaticSegment("clinics") view=ClinicsPage />
                         <Route path=StaticSegment("news") view=NewsPage />
-                        // <Route path=StaticSegment("about_hospital/history") view=HistoryPage
                         <Route path=(StaticSegment("about_hospital"), StaticSegment("history")) view=HistoryPage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("visions")) view=VisionPage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("foundation")) view=FoundationPage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("map")) view=MapPage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("strategic_development_plan")) view=StrategicDevelopmentPlanPage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("operational_plan")) view=OperationalPlanPage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("statistic_book")) view=StatisticBookPage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("organizational_structure")) view=OrganizationalStructurePage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("e_book")) view=EBookPage />
+                        <Route path=(StaticSegment("about_hospital"), StaticSegment("management_structure")) view=ManagementStructurePage />
+                        <Route path=(StaticSegment("doctor_schedule"), StaticSegment("doctor_name")) view=DoctorNamePage />
                     </Routes>
                 </main>
 

@@ -1,1 +1,10 @@
+pub mod e_book;
+pub mod foundation;
 pub mod history;
+pub mod management_structure;
+pub mod map;
+pub mod operational_plan;
+pub mod organizational_structure;
+pub mod statistic_book;
+pub mod strategic_development_plan;
+pub mod visions;

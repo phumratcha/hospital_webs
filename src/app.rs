@@ -14,10 +14,8 @@ use crate::pages::{
         organizational_structure::OrganizationalStructurePage, statistic_book::StatisticBookPage,
         strategic_development_plan::StrategicDevelopmentPlanPage, visions::VisionPage,
     },
-    clinics::ClinicsPage,
     doctor_schedule::doctor_name::DoctorNamePage,
     home::HomePage,
-    news::NewsPage,
 };
 
 pub fn shell(options: LeptosOptions) -> impl IntoView {
@@ -66,8 +64,6 @@ pub fn App() -> impl IntoView {
                         }
                     }>
                         <Route path=StaticSegment("") view=HomePage />
-                        <Route path=StaticSegment("clinics") view=ClinicsPage />
-                        <Route path=StaticSegment("news") view=NewsPage />
                         <Route path=(StaticSegment("about_hospital"), StaticSegment("history")) view=HistoryPage />
                         <Route path=(StaticSegment("about_hospital"), StaticSegment("visions")) view=VisionPage />
                         <Route path=(StaticSegment("about_hospital"), StaticSegment("foundation")) view=FoundationPage />

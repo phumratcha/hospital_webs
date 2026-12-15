@@ -1,7 +1,7 @@
 use leptos::prelude::*;
 use leptos_router::components::A;
 
-use crate::components::dropdown_nav::{DoctorScheduleDropdown, KnowHospitalDropdown};
+use crate::components::dropdown_nav::{DoctorScheduleDropdown, KnowHospitalDropdown, NewsDropdown};
 
 #[component]
 pub fn Navbar() -> impl IntoView {
@@ -25,12 +25,7 @@ pub fn Navbar() -> impl IntoView {
                     </A>
                     <KnowHospitalDropdown />
                     <DoctorScheduleDropdown />
-                    <A
-                        href="/news"
-                        attr:class="px-3 py-1.5 rounded-lg text-gray-200 hover:text-white hover:bg-gray-800 transition"
-                    >
-                        "ข่าวสาร"
-                    </A>
+                    <NewsDropdown />
                 </nav>
             </div>
         </header>
